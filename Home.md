@@ -1,9 +1,9 @@
 ## 🍔 TEAM
 
-- [Ellin](https://github.com/Elllin)
-- [Ed](https://github.com/sungik-choi)
-- [Ragdoll](https://github.com/MuseopKim)
-- [Hamill](https://github.com/Hamill210)
+- FE : [Ellin](https://github.com/Elllin)
+- FE : [Ed](https://github.com/sungik-choi)
+- BE : [Ragdoll](https://github.com/MuseopKim)
+- BE : [Hamill](https://github.com/Hamill210)
 
 ## 📝 Ground Rule
 
