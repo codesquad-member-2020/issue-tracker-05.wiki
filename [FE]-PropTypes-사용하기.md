@@ -57,7 +57,7 @@ Greeting.propTypes = {
 
 ## defaultProps
 
-ES6에 기본 매개변수가 이미 있지만, PropTypes에서도 이를 사용할 수 있다. 후자가 **React에서 기본 매개변수에 대해 타입 체킹을 해주므로** 더 바람직한 방법이라고 한다([링크](https://stackoverflow.com/questions/41488537/react-defaultprops-vs-es6-default-params-when-destructuring-performances-issu)). 그리고 `isRequired`를 사용하지 않았을 때, `defaultProps`가 설정돼있지 않다면 eslint에서 경고가 나타난다.
+ES6에 기본 매개변수가 이미 있지만, PropTypes에서도 이를 사용할 수 있다. [후자가 **React에서 기본 매개변수에 대해 타입 체킹을 해주므로** 더 바람직한 방법이라고 한다.](https://stackoverflow.com/questions/41488537/react-defaultprops-vs-es6-default-params-when-destructuring-performances-issu) 그리고 `isRequired`를 사용하지 않았을 때, `defaultProps`가 설정돼있지 않다면 eslint에서 경고가 나타난다.
 
 
 ```js
