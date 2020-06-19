@@ -14,4 +14,4 @@
 - [클래스명] Issue 제목
 
 ## 📃 API Documentation
-[API Documentation]()
+[API Documentation](https://www.notion.so/Github-Issue-Tracker-36e491e2e0084a0a92a968fe1a421f14)
